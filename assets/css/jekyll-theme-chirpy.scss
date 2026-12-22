@@ -1,0 +1,39 @@
+---
+---
+
+@use 'abstracts/variables' with (
+  $theme: '{{ site.theme_mode }}'
+);
+
+/* prettier-ignore */
+@use 'main
+{%- if jekyll.environment == 'production' -%}
+  .bundle
+{%- endif -%}
+';
+
+/* append your custom style below */
+
+/* Collapsible blocks (<details>): thin border around the block,
+   bold link-colored title line (the clickable <summary>) */
+.content details {
+  margin: 1rem 0;
+  padding: 0.1rem 1rem;
+  border: 1px solid var(--btn-border-color);
+  border-radius: 0.5rem;
+
+  > summary {
+    cursor: pointer;
+    padding: 0.5rem 0;
+    color: var(--link-color);
+    font-weight: 600;
+
+    &:hover {
+      text-decoration: underline;
+    }
+  }
+
+  &[open] {
+    padding-bottom: 0.6rem;
+  }
+}
