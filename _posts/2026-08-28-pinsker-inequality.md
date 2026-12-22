@@ -43,8 +43,8 @@ $$
 D_{KL}(P \parallel Q) \ge P_1 \ln \frac{P_1}{Q_1} + P_2 \ln \frac{P_2}{Q_2}
 $$
 
-### [증명]
-
+<details markdown="1">
+<summary>증명</summary>
 
 앞선 글에서 증명한 **로그합 부등식(Log-Sum Inequality)**은 다음과 같다:
 
@@ -67,6 +67,8 @@ $$
 D_{KL}(P \parallel Q) = \sum_{x \in X} p(x) \ln \frac{p(x)}{q(x)} \ge P_1 \ln \frac{P_1}{Q_1} + P_2 \ln \frac{P_2}{Q_2}
 $$
 
+</details>
+
 ### [직관적 의미]
 
 여러 개의 미세한 사건들을 $2$개의 큰 덩어리로 뭉뚱그려(Coarse-graining) 관찰할 경우, 분포 간의 구별 가능성(정보량)이 줄어들기 때문에 발산 값이 감소한다.
@@ -76,6 +78,11 @@ $$
 ---
 
 ## 2.2 부등식의 확장 (테일러 급수 전개)
+
+사건 $A$에서 두 확률의 차이를 $x = \delta(P, Q) = P(A) - Q(A)$라 하고, 2.1절 부등식의 우변을 $x$의 함수 $g(x)$로 본다. $g$를 $x = 0$ 근처에서 2차 테일러 전개하면 $g(x) \ge 2x^2$이다.
+
+<details markdown="1">
+<summary>테일러 전개를 이용한 유도</summary>
 
 임의의 사건 $A$에 대해 두 확률의 차이를 $\delta$라 정의하자:
 
@@ -130,6 +137,8 @@ $$
 $$
 g(x) = \frac{g''(c)}{2} x^2 \ge \frac{4}{2} x^2 = 2x^2 = 2 \delta(P, Q)^2
 $$
+
+</details>
 
 2.1절의 결과와 종합하면 다음 관계가 성립한다:
 

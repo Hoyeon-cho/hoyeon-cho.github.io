@@ -40,6 +40,9 @@ $$
 
 나머지 항 $R_k$를 구하기 위해 테일러 급수를 적분 형태로 풀어가보아야 한다.
 
+<details markdown="1">
+<summary>적분 형태로 풀어 가는 과정</summary>
+
 먼저 미적분학의 기본정리에 따라 다음과 같이 식을 적어본다.
 
 $$
@@ -70,6 +73,8 @@ $$
 =f\left(a\right)+f'\left(a\right)\left(x-a\right)+\frac{f''\left(a\right)}{2!}\left(x-a\right)^2+\int _a^x\frac{f^{\left(3\right)}\left(t\right)}{2!}\left(x-t\right)^2\ dt
 $$
 
+</details>
+
 이쯤 되면 규칙성이 확인된다. 이를 $k$번 진행하면 다음과 같이 항이 정리된다.
 
 $$
@@ -85,6 +90,9 @@ $$
 
 적분항은 실제 계산하기 어려울 수 있다. 또는 굳이 정확한 값을 모르고 대략적인 상한/하한 값만 알아도 충분한 경우들이 있다. 그래서 한 번 더 정리를 진행한다.
 
+<details markdown="1">
+<summary>적분의 평균값 정리를 적용하는 과정</summary>
+
 적분의 평균값 정리는 다음과 같다.
 
 $$
@@ -99,6 +107,8 @@ $$
 $$
 =f^{\left(k+1\right)}\left(c\right)\left[-\frac{\left(x-t\right)^{k+1}}{\left(k+1\right)!}\right]_a^x=f^{\left(k+1\right)}\left(c\right)\frac{\left(x-a\right)^{k+1}}{\left(k+1\right)!}
 $$
+
+</details>
 
 마지막으로 테일러 급수를 다시 정리해본다.
 

@@ -169,6 +169,9 @@ $$
 \frac{d}{dt}\left(\frac{\partial\mathbf r_i}{\partial q_j}\right) = \frac{\partial\dot{\mathbf r}_i}{\partial q_j}
 $$
 
+<details markdown="1">
+<summary>둘째 식의 확인</summary>
+
 둘째 식은 양변을 풀어 쓰면 편미분 순서만 다른 같은 식이다.
 
 $$
@@ -177,6 +180,8 @@ $$
 \frac{\partial\dot{\mathbf r}_i}{\partial q_j} &= \sum_k \frac{\partial^2\mathbf r_i}{\partial q_j\,\partial q_k}\,\dot q_k + \frac{\partial^2\mathbf r_i}{\partial q_j\,\partial t}
 \end{aligned}
 $$
+
+</details>
 
 ### 좌변 정리
 

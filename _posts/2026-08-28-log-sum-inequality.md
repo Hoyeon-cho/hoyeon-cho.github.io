@@ -20,6 +20,11 @@ $$
 
 ## 2. 증명
 
+젠센 부등식을 $f(x) = x \ln x$에 적용해 증명한다.
+
+<details markdown="1">
+<summary>젠센 부등식을 이용한 증명</summary>
+
 젠센 부등식(Jensen's Inequality)에 따르면, 볼록 함수 $f$와 합이 $1$인 가중치 $\lambda_i \ge 0$에 대해 다음이 성립한다:
 
 $$
@@ -54,13 +59,13 @@ $$
 
 위 설정들을 젠센 부등식의 좌변과 우변에 각각 대입해본다.
 
-### 1) 좌변 전개
+**1) 좌변 전개**
 
 $$
 \sum_{i=1}^n \lambda_i f(x_i) = \sum_{i=1}^n \frac{b_i}{B} \left(\frac{a_i}{b_i} \ln \frac{a_i}{b_i}\right) = \frac{1}{B} \sum_{i=1}^n a_i \ln \frac{a_i}{b_i}
 $$
 
-### 2) 우변 전개
+**2) 우변 전개**
 
 먼저 가중합 $\sum \lambda_i x_i$를 정리한다:
 
@@ -74,7 +79,7 @@ $$
 f\left(\sum_{i=1}^n \lambda_i x_i\right) = \left(\frac{\sum a_i}{B}\right) \ln \left(\frac{\sum a_i}{\sum b_i}\right)
 $$
 
-### 3) 젠센 부등식 적용 및 양변 정리
+**3) 젠센 부등식 적용 및 양변 정리**
 
 좌변과 우변의 결과를 젠센 부등식에 대입한다:
 
@@ -87,3 +92,5 @@ $$
 $$
 \therefore \sum_{i=1}^n a_i \ln \frac{a_i}{b_i} \ge \left(\sum_{i=1}^n a_i\right) \ln \frac{\sum_{i=1}^n a_i}{\sum_{i=1}^n b_i}
 $$
+
+</details>

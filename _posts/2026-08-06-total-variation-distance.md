@@ -26,7 +26,8 @@ $$
 
 어떻게 사건 $A$를 조합하든 그 차이가 최대가 되는 값과 같다는 것이다.
 
-증명 --------------------
+<details markdown="1">
+<summary>최댓값이 TV 거리와 같다는 증명</summary>
 
 먼저, 너무 당연한 식 하나를 쓴다.
 
@@ -83,7 +84,7 @@ $$
 
 당연히 그 역도 가능하다.
 
---------------------
+</details>
 
 이어서 다음과 같은 성질도 가진다.
 
@@ -118,6 +119,9 @@ $$
 
 그렇다면 왜 $(1 - D_{TV})$인가에 대해서도 이야기해야 한다.
 
+<details markdown="1">
+<summary>1에서 TV 거리를 뺀 값이 되는 이유</summary>
+
 $D_{TV}$의 sum 안쪽 항을 다음과 같이 쓸 수 있다.
 
 $$
@@ -140,3 +144,5 @@ $$
 $$
 \max _{\gamma }\ P_{\gamma }\left(X=Y\right)=\sum _x\min \left(p\left(x\right),q\left(x\right)\right)=1-D_{TV}\left(p,q\right)
 $$
+
+</details>

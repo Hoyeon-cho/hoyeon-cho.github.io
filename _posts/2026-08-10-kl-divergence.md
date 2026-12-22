@@ -108,7 +108,8 @@ $$
 H\left(P\right)\le H\left(P,\ Q\right)
 $$
 
-증명 --------------------
+<details markdown="1">
+<summary>엔트로피가 크로스 엔트로피 이하라는 증명</summary>
 
 $$
 H\left(P,\ Q\right)-H\left(P\right)=-\sum _xp\left(x\right)\log \left(\frac{q\left(x\right)}{p\left(x\right)}\right)
@@ -125,7 +126,7 @@ $$
 
 log2를 ln으로 대체한것은 수학적 편리 때문이다. 결과는 달라질것이 없다.
 
---------------------
+</details>
 
 ## 3. KL Divergence
 
